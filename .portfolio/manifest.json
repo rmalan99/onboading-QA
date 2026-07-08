@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "title": "test-onboard",
+  "type": "web",
+  "category": "product/myself",
+  "description": {
+    "es": "Portafolio de QA con metodología para reportes de bugs y escenarios de prueba.",
+    "en": "QA portfolio with a methodology for bug reports and test scenarios."
+  },
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "Base UI"
+  ],
+  "links": {
+    "github": "https://github.com/rmalan99/onboading-QA",
+    "demo": "https://onboading-qa.vercel.app/"
+  },
+  "media": {
+    "kind": "image",
+    "src": "public/portfolio/header-cover.png",
+    "alt": "Portfolio header screenshot"
+  }
+}
