@@ -152,7 +152,7 @@ export const es = {
     tag: "Escaenarios de prueba",
     title: "Cómo cubro un feature antes de que se desarrolle",
     subtitle: "Feature solicitado: el banner del tablero debe contabilizar facturas pendientes y puntos reconocidos.",
-    appBadge: "⌖ App: Pulso",
+    appBadge: "⌖ App: NovaTech",
     bannerBadge: "⌖ Banner a probar",
     requestTitle: "Solicitud del cliente",
     requestLead: "Dentro del banner del tablero (Mi Tablero), se deben contabilizar todas las facturas pendientes, incluyendo las que tienen puntos reconocidos y las que no.",

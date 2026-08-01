@@ -152,7 +152,7 @@ export const en = {
     tag: "Test scenarios",
     title: "How I cover a feature before it is developed",
     subtitle: "Requested feature: the dashboard banner must count pending invoices and recognized points.",
-    appBadge: "⌖ App: Pulso",
+    appBadge: "⌖ App: NovaTech",
     bannerBadge: "⌖ Banner to test",
     requestTitle: "Client request",
     requestLead: "Inside the dashboard banner (My Dashboard), all pending invoices must be counted, including those with and without recognized points.",
